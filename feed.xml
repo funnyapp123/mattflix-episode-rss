@@ -7,7 +7,14 @@
     <ns0:link href="https://funnyapp123.github.io/mattflix-episode-rss/feed.xml" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 27 Nov 2026 03:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:01:02 +0000</lastBuildDate>
+    <item>
+      <title>The Gilded Age: S4E5</title>
+      <link>https://thetvdb.com/series/364412</link>
+      <description>Dinner Is Served (Aired: 2026-11-29)</description>
+      <pubDate>Sun, 29 Nov 2026 00:01:02 +0000</pubDate>
+      <guid isPermaLink="false">tvdb:series:364412:episode:12063265</guid>
+    </item>
     <item>
       <title>Dexter: Resurrection: S2E5</title>
       <link>https://thetvdb.com/series/452595</link>
