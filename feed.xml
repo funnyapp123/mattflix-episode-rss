@@ -7,7 +7,14 @@
     <ns0:link href="https://funnyapp123.github.io/mattflix-episode-rss/feed.xml" rel="self" />
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 00:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:01:01 +0000</lastBuildDate>
+    <item>
+      <title>Phineas and Ferb: S6E3</title>
+      <link>https://thetvdb.com/series/81848</link>
+      <description>Doofenclaus and the Curse of Pirate Santa (Aired: 2026-12-01)</description>
+      <pubDate>Tue, 01 Dec 2026 00:01:01 +0000</pubDate>
+      <guid isPermaLink="false">tvdb:series:81848:episode:12112221</guid>
+    </item>
     <item>
       <title>The Gilded Age: S4E5</title>
       <link>https://thetvdb.com/series/364412</link>
